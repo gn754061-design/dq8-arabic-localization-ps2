@@ -1,0 +1,27 @@
+{
+  "package": "DQ8 Arabic PC Patch Studio v46",
+  "source_iso_sha256": "a38f71b7a02f1ae0fe65cc78137ee9c943b75b44473ae1cd5ed89ef0e61400e9",
+  "expected_output_sha256": "aea5e7666734ba6577b3695963bc0dcb78db9ad8993f90266920bbfa424adedf",
+  "files": {
+    "assets/font/00_FontTex_s3_europe_Challenge_0.tm2.png": "1f7e83ef869ff01d634e66c6b5081dbcbccdba971e91434e13a89eab55448233",
+    "assets/font/01_FontTex_l3_europe_Challenge_0.tm2.png": "478cc288efc28918bd7e5ccb9876f22bb7a4f925b947ce84e419483e7e248880",
+    "assets/tbl/tbl_USER_CORRECT_144.txt": "0a303e303924fa0ba4e93acc68a8cd963f5c6c3779d46eb9b4b3fee2ffb78fbf",
+    "assets/text/DQ8_TEXT_SOURCE_MASTER_v46.csv": "075da7a2b43c1b0430e8033367134def31e59c3188785b59a0580446a795bda7",
+    "assets/text/DQ8_TEXT_SOURCE_MASTER_v45.csv": "feaef250375735866aecacb46ac223ad220847d2bcc3c4f12dfd8c026ec0d819",
+    "assets/text/base/DQ8_ALL_TEXTS_FIXEDBYTE_AR_v38_SHOPS_PLACES_ORDERED.csv": "73a8a5193ddcb70bdc83090825640b1efe2331a4d45629cc9f137aa6715624e5",
+    "assets/text/names/DQ8_MONSTER_NAMES_v45_PRIOR_TERMS_THREE_SLIMES.csv": "72966041fdb9b5cf8473fd2e84d1971772db4c5ccac9b482c3f3006bb6b2c3c1",
+    "assets/text/original_inputs/DQ8_Texts_EN_AR_v33_STRICT_ORIGINAL_SPAN_REVIEW.csv": "08265f583a59b2028e22e080982e75786bcdf31b731ad558f5ff8fa06e54d084",
+    "assets/text/original_inputs/DQ8_VTALK_ALL_TEXTS_MASTER_EN_AR_v25_STRICT_ORIGINAL_SPAN_REVIEW.csv": "2ceae59008761116adbb4f314ef92753545fd401d7e190bb5c2533cc38a48fc6",
+    "assets/ui/menu_labels_reference.png": "3c461392c6958638c0c0fddfcdc19f3db5755716bd7a498169e1830b35a58d1a",
+    "assets/ui/menu_nml_1_8664_AR_v11.bin": "54c2f920963d08c0d4ec97178a3bfaf78661dbd4803bf31681b594015a613e95",
+    "patch/DQ8_AR_FIXEDBYTE_v46.dq8p": "083459ac7b33da44693ebbf18567ee25bd285eac7546bef039d44681d5528742",
+    "patch/DQ8_AR_FIXEDBYTE_v45.dq8p": "9f7981918aa25eac2e2d6b9174be542d5ff1cd6fb284a80125d53668076b915d",
+    "patch/DQ8_AR_FIXEDBYTE_v45_MONSTER_TERMS_THREE_SLIMES_REPORT.json": "4e6841c6e5f8c013e44fb8da22509787ac09bbc2961a240fa0c084ddd78fac44",
+    "patch/PATCH_INFO.json": "88c4195c1dccaf70584794163dccff3f4393c3321a29779e84a461e39f8a3c19",
+    "patch/SELF_TEST_RESULT.txt": "a5139b82a0441191dc808292250d0cf8a5fd456c11b30e29311e43b540e4988f",
+    "tools/APPLY_PATCH_CLI.py": "b34419efbbc2bcba0fce3e37d426b12bcb3bd663596a492884b6ad38a6737dcf",
+    "tools/dq8_codec.py": "6489f332369ccbe9ff61b0d61ab5c62fc3213a18e1211b29e56c5c8490f4b593",
+    "tools/BUILD_PATCH.py": "069120f8c4564897085bc285cc28cda06ad2a96d99823f35e6960e6a2045c629",
+    "tools/UPGRADE_TRANSLATION_v46.py": "4f3db73670fcb37cafb4878fcfbe3d81115e5aa610158243a7c3aa8c51a6b79f"
+  }
+}

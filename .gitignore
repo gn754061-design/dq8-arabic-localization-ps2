@@ -1,0 +1,31 @@
+# Retail game images & extracted disc files (NEVER commit copyrighted game assets)
+*.iso
+*.ISO
+*.bin.bak
+*.backup
+files/
+extracted_text/
+
+# Archives & temporary outputs
+*.zip
+*.7z
+*.rar
+*.tmp
+*.log
+
+# Duplicate root copies (canonical copies live under assets/)
+/DQ8_TEXT_SOURCE_MASTER_v45.csv
+/DQ8_TEXT_SOURCE_MASTER_v46.csv
+/tbl_USER_CORRECT_144.txt
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

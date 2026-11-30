@@ -1,0 +1,9 @@
+SELF TEST PASS (v46)
+Source SHA256: a38f71b7a02f1ae0fe65cc78137ee9c943b75b44473ae1cd5ed89ef0e61400e9
+Expected output SHA256: aea5e7666734ba6577b3695963bc0dcb78db9ad8993f90266920bbfa424adedf
+Patch records: 7377
+Updated text rows over v45: 285
+All 7,378 blocks non-overlapping & source-hash verified: PASS
+Phonetic item names & Ultimate Key fixed: PASS
+UI phonetic fixes & idiom/grammar fixes: PASS
+DQ8P Builder + CLI Patcher + TBL P=ﻹ fixed: PASS

@@ -1,0 +1,40 @@
+{
+  "version": "v45-monster-terms-three-slimes",
+  "base": "v44-normal-tbl-names-all-duplicates",
+  "source_iso_sha256": "a38f71b7a02f1ae0fe65cc78137ee9c943b75b44473ae1cd5ed89ef0e61400e9",
+  "output_iso_sha256": "04f1cdf6978069970c34ab8804f26d3e64e3760c68be8b7d5ae27bd774c3667f",
+  "iso_size": 4180148224,
+  "patch_records": 10318,
+  "base_v44_records": 7378,
+  "monster_override_records": 2940,
+  "monster_translation_policy": "Monster names only are restored from the previously proofread v37 terminology, while item and party names remain exactly as in v44. Retail typo 'silme' is normalized to Arabic سلايم.",
+  "fit_policy": "Fixed-byte only. Previous literary name is used when it fits. If a definite article would overflow, it is removed before any other shortening.",
+  "normal_tbl_policy": "Same normal user TBL/shape_run as ordinary text; no special Challenge name encoder.",
+  "tutorial_battle_override": {
+    "rows": [
+      "word:Monsters:358",
+      "word:Monsters:359",
+      "word:Monsters:360"
+    ],
+    "singular_plural": "سلايم",
+    "encoded_hex": "DFCC3E58",
+    "reason": "The opening 3-slime target list was resolving the second and third visible entries to the adjacent emerald-dragon word rows; these three runtime display slots are forced to the same Slime label."
+  },
+  "critical_terms": {
+    "slime": "سلايم",
+    "emerald dragon": "التنين الزمردي",
+    "vermillion dragon": "التنين القرمزي",
+    "silver dragon": "التنين الفضي",
+    "golden dragon": "التنين الذهبي"
+  },
+  "restored_monster_rows": 2177,
+  "unsupported_tag_rows_left_as_v44": 5,
+  "article_compactions_needed": 0,
+  "critical_checks": {
+    "first_three_binary_silme_records_all_slime": true,
+    "tutorial_word_358_359_360_all_slime": true,
+    "items_unchanged_from_v44": true,
+    "party_unchanged_from_v44": true,
+    "word_headers_remain_v44_locked": true
+  }
+}
